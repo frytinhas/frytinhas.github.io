@@ -8,6 +8,7 @@ type Project = {
   href: string;
   image?: string;
   imageAlt?: string;
+  uncroppedImage?: boolean;
   featured?: boolean;
   metric?: string;
 };
@@ -42,6 +43,7 @@ const external = {
   interaction: 'https://www.fab.com/listings/a313d8db-56b1-4a05-b8fa-1afbf89297ee',
   economy: 'https://www.fab.com/listings/824c128b-d896-4cbc-b349-e76bff9427f9',
   frontline: 'https://store.steampowered.com/app/1772220/FRONTLINE/',
+  bloxDig: 'https://www.roblox.com/pt/games/94156436214840/Blox-Dig',
   fries: 'https://www.fab.com/listings/afa21a0c-a7a2-4e71-a0f6-c1ef93ad7598',
 };
 
@@ -90,6 +92,7 @@ export const portfolio: Record<Locale, PortfolioCopy> = {
       { name: 'Universal Interaction System', kind: 'Plugin', description: 'I developed a documented replicated interaction framework that validates and executes gameplay interactions simply and reliably.', tags: ['C++', 'Blueprint', 'Replication'], href: external.interaction, image: '/projects/interaction.jpg', imageAlt: 'Universal Interaction System preview' },
       { name: 'Universal Economy System', kind: 'Plugin', description: 'I developed a multiplayer-ready economy layer for currencies, player money, storage methods, and game-specific monetary systems.', tags: ['C++', 'Blueprint', 'Replication'], href: external.economy, image: '/projects/economy.jpg', imageAlt: 'Universal Economy System preview' },
       { name: 'FRONTLINE', kind: 'Tactical shooter', description: 'I worked on gameplay for a competitive tactical shooter, including multiplayer systems, EOS matchmaking, Steam integration, UI, and replicated game state.', tags: ['Unreal Engine', 'C++', 'EOS', 'GAS'], href: external.frontline, image: '/projects/frontline.jpg', imageAlt: 'FRONTLINE game key art', metric: '14k+ Steam wishlists' },
+      { name: 'Blox Dig!', kind: 'Roblox game', description: 'I developed a mining game where players break blocks, upgrade their pickaxe, and dig toward the core.', tags: ['Roblox', 'Luau'], href: external.bloxDig, image: '/projects/blox-dig.webp', imageAlt: 'Blox Dig! artwork showing a miner overlooking a cavern filled with crystals', uncroppedImage: true },
       { name: 'Fries Library', kind: 'Engine tools', description: 'I developed a C++ utility library that fills practical Unreal Engine gaps with developer-focused functions exposed to Blueprint.', tags: ['Unreal Engine', 'C++', 'Blueprint'], href: external.fries, image: '/projects/fries.jpg', imageAlt: 'Fries Library preview' },
     ],
     experiencesList: [
@@ -142,6 +145,7 @@ export const portfolio: Record<Locale, PortfolioCopy> = {
       { name: 'Universal Interaction System', kind: 'Plugin', description: 'Desenvolvi um framework de interação replicado e documentado que valida e executa interações de gameplay de forma simples e confiável.', tags: ['C++', 'Blueprint', 'Replicação'], href: external.interaction, image: '/projects/interaction.jpg', imageAlt: 'Prévia do Universal Interaction System' },
       { name: 'Universal Economy System', kind: 'Plugin', description: 'Desenvolvi uma camada de economia pronta para multiplayer, com moedas, dinheiro do jogador, métodos de armazenamento e sistemas monetários específicos para cada jogo.', tags: ['C++', 'Blueprint', 'Replicação'], href: external.economy, image: '/projects/economy.jpg', imageAlt: 'Prévia do Universal Economy System' },
       { name: 'FRONTLINE', kind: 'Tactical shooter', description: 'Trabalhei no gameplay de um shooter tático competitivo, incluindo sistemas multiplayer, matchmaking com EOS, Steam, UI e estado de jogo replicado.', tags: ['Unreal Engine', 'C++', 'EOS', 'GAS'], href: external.frontline, image: '/projects/frontline.jpg', imageAlt: 'Key art de FRONTLINE', metric: '14 mil+ wishlists na Steam' },
+      { name: 'Blox Dig!', kind: 'Jogo no Roblox', description: 'Desenvolvi um jogo de mineração em que os jogadores quebram blocos, melhoram a picareta e escavam rumo ao núcleo.', tags: ['Roblox', 'Luau'], href: external.bloxDig, image: '/projects/blox-dig.webp', imageAlt: 'Arte de Blox Dig! com um mineiro diante de uma caverna cheia de cristais', uncroppedImage: true },
       { name: 'Fries Library', kind: 'Ferramentas de engine', description: 'Desenvolvi uma biblioteca de utilitários em C++ que resolve lacunas práticas da Unreal Engine com funções voltadas a desenvolvedores e expostas ao Blueprint.', tags: ['Unreal Engine', 'C++', 'Blueprint'], href: external.fries, image: '/projects/fries.jpg', imageAlt: 'Prévia da Fries Library' },
     ],
     experiencesList: [

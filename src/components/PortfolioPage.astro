@@ -91,7 +91,7 @@ const socials = {
     <p class="subsection-label">{copy.projects.otherLabel}</p>
     <div class="secondary-projects">
       {secondaryProjects.map((project) => <article class="secondary-project">
-        <img src={project.image} alt={project.imageAlt} loading="lazy" decoding="async" />
+        <img class:list={{ 'project-image-uncropped': project.uncroppedImage }} src={project.image} alt={project.imageAlt} loading="lazy" decoding="async" />
         <div>
           <p class="project-kind">{project.kind}</p>
           <h3>{project.name}</h3>

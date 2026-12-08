@@ -45,6 +45,7 @@ const external = {
   frontline: 'https://store.steampowered.com/app/1772220/FRONTLINE/',
   bloxDig: 'https://www.roblox.com/pt/games/94156436214840/Blox-Dig',
   fries: 'https://www.fab.com/listings/afa21a0c-a7a2-4e71-a0f6-c1ef93ad7598',
+  apocrophia: 'https://victorhenmrod.itch.io/apocrophia',
 };
 
 export const portfolio: Record<Locale, PortfolioCopy> = {
@@ -94,6 +95,7 @@ export const portfolio: Record<Locale, PortfolioCopy> = {
       { name: 'FRONTLINE', kind: 'Tactical shooter', description: 'I worked on gameplay for a competitive tactical shooter, including multiplayer systems, EOS matchmaking, Steam integration, UI, and replicated game state.', tags: ['Unreal Engine', 'C++', 'EOS', 'GAS'], href: external.frontline, image: '/projects/frontline.jpg', imageAlt: 'FRONTLINE game key art', metric: '14k+ Steam wishlists' },
       { name: 'Blox Dig!', kind: 'Roblox game', description: 'I developed a mining game where players break blocks, upgrade their pickaxe, and dig toward the core.', tags: ['Roblox', 'Luau'], href: external.bloxDig, image: '/projects/blox-dig.webp', imageAlt: 'Blox Dig! artwork showing a miner overlooking a cavern filled with crystals', uncroppedImage: true },
       { name: 'Fries Library', kind: 'Engine tools', description: 'I developed a C++ utility library that fills practical Unreal Engine gaps with developer-focused functions exposed to Blueprint.', tags: ['Unreal Engine', 'C++', 'Blueprint'], href: external.fries, image: '/projects/fries.jpg', imageAlt: 'Fries Library preview' },
+      { name: 'Apocrophia', kind: 'First-person shooter', description: 'A fast-paced FPS where a girl battles hordes of zombies and other creatures to rescue her kidnapped dog while avoiding infection.', tags: ['Unreal Engine', 'Windows'], href: external.apocrophia, image: '/projects/apocrophia.webp', imageAlt: 'Apocrophia cover featuring a dog wearing sunglasses and a crown, surrounded by green smoke', uncroppedImage: true },
     ],
     experiencesList: [
       { company: 'Poseidon Studios', role: 'Pleno Gameplay Engineer', period: 'Jan 2026 — Jun 2026', location: 'Bucharest, Romania · Remote', description: 'I built gameplay features, UI, AI, and scalable frameworks for AA Unreal Engine projects in C++ and Blueprint.' },
@@ -147,6 +149,7 @@ export const portfolio: Record<Locale, PortfolioCopy> = {
       { name: 'FRONTLINE', kind: 'Tactical shooter', description: 'Trabalhei no gameplay de um shooter tático competitivo, incluindo sistemas multiplayer, matchmaking com EOS, Steam, UI e estado de jogo replicado.', tags: ['Unreal Engine', 'C++', 'EOS', 'GAS'], href: external.frontline, image: '/projects/frontline.jpg', imageAlt: 'Key art de FRONTLINE', metric: '14 mil+ wishlists na Steam' },
       { name: 'Blox Dig!', kind: 'Jogo no Roblox', description: 'Desenvolvi um jogo de mineração em que os jogadores quebram blocos, melhoram a picareta e escavam rumo ao núcleo.', tags: ['Roblox', 'Luau'], href: external.bloxDig, image: '/projects/blox-dig.webp', imageAlt: 'Arte de Blox Dig! com um mineiro diante de uma caverna cheia de cristais', uncroppedImage: true },
       { name: 'Fries Library', kind: 'Ferramentas de engine', description: 'Desenvolvi uma biblioteca de utilitários em C++ que resolve lacunas práticas da Unreal Engine com funções voltadas a desenvolvedores e expostas ao Blueprint.', tags: ['Unreal Engine', 'C++', 'Blueprint'], href: external.fries, image: '/projects/fries.jpg', imageAlt: 'Prévia da Fries Library' },
+      { name: 'Apocrophia', kind: 'Tiro em primeira pessoa', description: 'Um FPS de ritmo acelerado em que uma garota enfrenta hordas de zumbis e outras criaturas para resgatar seu cachorro sequestrado, evitando ser infectada.', tags: ['Unreal Engine', 'Windows'], href: external.apocrophia, image: '/projects/apocrophia.webp', imageAlt: 'Capa de Apocrophia com um cachorro de óculos escuros e coroa, cercado por fumaça verde', uncroppedImage: true },
     ],
     experiencesList: [
       { company: 'Poseidon Studios', role: 'Pleno Gameplay Engineer', period: 'Jan 2026 — Jun 2026', location: 'Bucareste, Romênia · Remoto', description: 'Desenvolvi features de gameplay, UI, IA e frameworks escaláveis para projetos AA em Unreal Engine com C++ e Blueprint.' },

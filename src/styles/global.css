@@ -87,7 +87,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .secondary-projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .secondary-project { border-top: 1px solid var(--navy); padding-top: 1rem; display: grid; grid-template-columns: 165px 1fr; gap: 1.25rem; }
 .secondary-project img { width: 165px; height: 120px; object-fit: cover; }
-.secondary-project .project-image-uncropped { height: auto; aspect-ratio: 16 / 9; object-fit: contain; align-self: start; }
+.secondary-project .project-image-uncropped { height: auto; object-fit: contain; align-self: start; }
 .secondary-project h3 { font-size: 1.5rem; }
 .secondary-project > div > p { font-size: .9rem; }
 .metric { color: var(--blue) !important; font: .74rem var(--mono); margin: 0 0 1rem !important; }
